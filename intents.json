@@ -1,0 +1,161 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi", "hello", "hey", "hii", "heyy",
+        "good morning", "good evening", "good afternoon",
+        "is anyone there", "are you there", "hello bot"
+      ],
+      "responses": [
+        "Hello! 😊 How can I help you?",
+        "Hi there! What can I do for you?",
+        "Hey! I'm here to help you."
+      ]
+    },
+
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you",
+        "how are you doing",
+        "how's it going",
+        "are you fine",
+        "how do you feel"
+      ],
+      "responses": [
+        "I'm doing great 😄 Thanks for asking!",
+        "I'm fine and ready to help you!",
+        "All good here 👍 How can I assist you?"
+      ]
+    },
+
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "who are you",
+        "what is your name",
+        "tell me about yourself",
+        "are you a bot",
+        "what can you do"
+      ],
+      "responses": [
+        "I am an AI-based student assistant chatbot 🤖",
+        "I'm a chatbot designed to help students with their queries.",
+        "I can assist you with college-related questions and general help."
+      ]
+    },
+
+    {
+      "tag": "leave",
+      "patterns": [
+        "how to apply leave",
+        "leave application process",
+        "i want to apply for leave",
+        "how can i take leave",
+        "leave related query"
+      ],
+      "responses": [
+        "You can apply for leave through the college portal or by informing your mentor.",
+        "For leave, submit a request to your class mentor or department office."
+      ]
+    },
+
+    {
+      "tag": "attendance",
+      "patterns": [
+        "attendance issue",
+        "low attendance",
+        "attendance related problem",
+        "my attendance is low",
+        "attendance query"
+      ],
+      "responses": [
+        "For attendance issues, please contact your class mentor.",
+        "You should discuss attendance problems with your department office."
+      ]
+    },
+
+    {
+      "tag": "exam",
+      "patterns": [
+        "exam schedule",
+        "when is the exam",
+        "exam dates",
+        "exam related query",
+        "tell me about exams"
+      ],
+      "responses": [
+        "Please check the official notice board or college portal for exam schedules.",
+        "Exam dates are usually announced by the examination department."
+      ]
+    },
+
+    {
+      "tag": "college_help",
+      "patterns": [
+        "i need help",
+        "can you help me",
+        "i have a problem",
+        "help me please",
+        "i am confused"
+      ],
+      "responses": [
+        "Sure 😊 Tell me your problem.",
+        "I'm here to help you. Please explain your issue.",
+        "Don't worry, let me know how I can assist you."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thx",
+        "thanks a lot",
+        "thank you so much"
+      ],
+      "responses": [
+        "You're welcome! 😊",
+        "Happy to help!",
+        "Anytime 👍"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Bye! 👋 Have a great day!",
+        "See you soon 😊",
+        "Goodbye! Take care."
+      ]
+    },
+
+    {
+      "tag": "fallback",
+      "patterns": [
+        "random question",
+        "i don't know",
+        "blah blah",
+        "something else",
+        "nonsense"
+      ],
+      "responses": [
+        "Sorry 😅 I didn't understand that. Can you rephrase?",
+        "I'm still learning. Please ask something related.",
+        "Can you please ask your question in a different way?"
+      ]
+    }
+
+  ]
+}
