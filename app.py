@@ -4,12 +4,12 @@ import json
 import pickle
 import numpy as np
 import nltk
+from nltk.stem import WordNetLemmatizer
+from tensorflow.keras.models import load_model
+
 nltk.download('punkt')
 nltk.download('punkt_tab')
 nltk.download('wordnet')
-
-from nltk.stem import WordNetLemmatizer
-from tensorflow.keras.models import load_model
 
 lemmatizer = WordNetLemmatizer()
 
@@ -47,4 +47,5 @@ if user_input:
     intent = predict_intent(user_input)
     response = get_response(intent)
     st.text_area("Bot:", value=response, height=100)
+
 
